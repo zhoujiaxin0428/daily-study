@@ -1,0 +1,116 @@
+/* =========================================================
+   DreamChaser Design System Tokens
+   Warm Editorial Minimalism (Light) + Linear Warm Obsidian (Dark)
+   ========================================================= */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-canvas: #f6f4f0;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #fbfaf8;
+  --bg-subtle: #efece6;
+  --bg-subtle-hover: #e7e3db;
+  --bg-glass: rgba(246, 244, 240, 0.8);
+  --bg-overlay: rgba(28, 25, 23, 0.36);
+
+  /* Ink / Typography */
+  --text-primary: #1c1917;
+  --text-secondary: #5c564f;
+  --text-muted: #938c82;
+  --text-inverse: #ffffff;
+
+  /* Borders */
+  --border-subtle: rgba(28, 25, 23, 0.075);
+  --border-default: rgba(28, 25, 23, 0.12);
+  --border-strong: rgba(28, 25, 23, 0.22);
+
+  /* Brand Accent — Ember Terracotta ("Morning Horizon") */
+  --accent: #d4603c;
+  --accent-hover: #bd4e2c;
+  --accent-active: #a74224;
+  --accent-soft: rgba(212, 96, 60, 0.11);
+  --accent-soft-hover: rgba(212, 96, 60, 0.17);
+  --accent-ring: rgba(212, 96, 60, 0.28);
+
+  /* Semantic Colors */
+  --success: #2a8564;
+  --success-soft: rgba(42, 133, 100, 0.11);
+  --warning: #c67f28;
+  --warning-soft: rgba(198, 127, 40, 0.12);
+  --danger: #c94444;
+  --danger-soft: rgba(201, 68, 68, 0.1);
+  --info: #486492;
+  --info-soft: rgba(72, 100, 146, 0.11);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(28, 25, 23, 0.04);
+  --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.05), 0 1px 2px rgba(28, 25, 23, 0.03);
+  --shadow-md: 0 8px 24px -4px rgba(28, 25, 23, 0.08), 0 2px 6px rgba(28, 25, 23, 0.04);
+  --shadow-lg: 0 24px 48px -12px rgba(28, 25, 23, 0.16), 0 4px 12px rgba(28, 25, 23, 0.06);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --topbar-height: 60px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 140ms;
+  --t-normal: 220ms;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-canvas: #11100f;
+  --bg-surface: #1a1917;
+  --bg-surface-hover: #211f1d;
+  --bg-subtle: #252320;
+  --bg-subtle-hover: #2e2b27;
+  --bg-glass: rgba(17, 16, 15, 0.82);
+  --bg-overlay: rgba(0, 0, 0, 0.62);
+
+  --text-primary: #f4f1eb;
+  --text-secondary: #a8a196;
+  --text-muted: #726c64;
+  --text-inverse: #141210;
+
+  --border-subtle: rgba(255, 248, 240, 0.075);
+  --border-default: rgba(255, 248, 240, 0.12);
+  --border-strong: rgba(255, 248, 240, 0.22);
+
+  --accent: #e87a54;
+  --accent-hover: #f18c69;
+  --accent-active: #d96943;
+  --accent-soft: rgba(232, 122, 84, 0.14);
+  --accent-soft-hover: rgba(232, 122, 84, 0.22);
+  --accent-ring: rgba(232, 122, 84, 0.34);
+
+  --success: #45b288;
+  --success-soft: rgba(69, 178, 136, 0.14);
+  --warning: #e5a349;
+  --warning-soft: rgba(229, 163, 73, 0.14);
+  --danger: #e26464;
+  --danger-soft: rgba(226, 100, 100, 0.14);
+  --info: #7899ce;
+  --info-soft: rgba(120, 153, 206, 0.15);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 12px 28px -6px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 28px 56px -12px rgba(0, 0, 0, 0.68);
+}

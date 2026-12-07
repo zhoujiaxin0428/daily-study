@@ -28,5 +28,12 @@ venv/
 __pycache__/
 *.py[cod]
 
-# 本地环境变量（数据库密码之类不要提交）
+# ===== Node / 前端 =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ===== 本地敏感配置（数据库密码、密钥等不要提交）=====
 .env
+**/src/main/resources/application.properties
